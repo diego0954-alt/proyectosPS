@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para mi amor 🎄</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;background:linear-gradient(#0d1b33,#1d2f52) fixed;color:#fdf3e7;font-family:'Playfair Display',Georgia,serif;text-align:center;overflow-x:hidden}
+h1,h2,.firma{font-family:'Dancing Script',cursive;color:#ffd98a}
+h1{font-size:clamp(2.4rem,11vw,4rem)}
+[hidden]{display:none!important}
+#entrada{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:24px}
+input,button,details{font:inherit;width:min(320px,100%);border-radius:30px;padding:12px 18px}
+input{border:2px solid #ffd98a;text-align:center;background:#fff;color:#222}
+button{border:0;background:#b8243c;color:#fff;cursor:pointer}
+details{background:rgba(255,255,255,.08);border-radius:18px}
+summary{cursor:pointer;color:#ffd98a}
+details p{margin-top:8px;font-style:italic}
+#error{min-height:1.4em;color:#ffb3bd}
+main{max-width:600px;margin:auto;padding:32px 20px 70px;display:flex;flex-direction:column;align-items:center;gap:36px;position:relative;z-index:1}
+svg{width:min(340px,90vw)}
+.luz{animation:brillo 1.4s ease-in-out infinite alternate}
+.luz:nth-of-type(2n){animation-delay:.5s}.luz:nth-of-type(3n){animation-delay:.9s}
+@keyframes brillo{from{opacity:.25}to{opacity:1;filter:drop-shadow(0 0 5px currentColor)}}
+.poema{background:#fff8f0;color:#5a1f2a;border-radius:20px;padding:30px 24px;width:100%;line-height:1.9}
+.poema h2{color:#b8243c;font-size:2.2rem}
+.firma{color:#b8243c;font-size:1.8rem;margin-top:16px}
+.cae{position:fixed;top:-40px;pointer-events:none;animation:caer linear forwards;z-index:2}
+@keyframes caer{to{transform:translateY(110vh) rotate(360deg)}}
+.rosas{display:flex;gap:8px;font-size:2.6rem}
+.rosas span{animation:florecer 1.4s ease-out both}
+.rosas span:nth-child(2){animation-delay:.4s}.rosas span:nth-child(3){animation-delay:.8s}.rosas span:nth-child(4){animation-delay:1.2s}.rosas span:nth-child(5){animation-delay:1.6s}
+@keyframes florecer{from{opacity:0;transform:scale(0) rotate(-120deg)}}
+h2{font-size:2rem}
+.cupones{display:grid;gap:14px;width:100%}
+.cupones label{display:flex;gap:12px;align-items:center;justify-content:space-between;cursor:pointer;background:#b8243c;border:3px dashed #ffd98a;border-radius:14px;padding:18px}
+.tic{width:30px;height:30px;flex:none;padding:0;accent-color:#1f7a4a}
+.usado{opacity:.6}.usado span{text-decoration:line-through}
+dialog{margin:auto;border:0;border-radius:18px;padding:24px;width:min(320px,90vw);text-align:center;color:#5a1f2a}
+dialog button{margin-top:12px}
+.zona{position:relative;width:min(320px,100%)}.zona button{width:100%}
+.chispa{position:absolute;width:6px;height:6px;border-radius:50%;pointer-events:none}
+.disco{width:100%;background:#b8243c;border:3px solid #ffd98a;border-radius:24px;padding:22px 16px}
+.disco audio{width:100%;margin-top:12px}
+@media(prefers-reduced-motion:reduce){.luz{animation:none}}
+</style>
+</head>
+<body>
+<section id="entrada">
+  <h1>Tengo un regalo para ti</h1>
+  <p>Para ingresar tienes que poner la contraseña</p>
+  <label for="clave">Lo que más me gusta de la naturaleza es…</label>
+  <input id="clave" type="text" placeholder="Escribe aquí" autocomplete="off" autocapitalize="off">
+  <button id="entrar">Ingresar</button>
+  <p id="error" role="alert"></p>
+  <details><summary>Pista</summary><p>Me gustan mucho, te he dicho que crecen en mi patio y las encuentro muy bonitas.</p></details>
+</section>
+
+<main id="regalo" hidden>
+  <h1>Feliz Navidad, mi amor</h1>
+  <div class="rosas" aria-hidden="true"><span>🌹</span><span>🌹</span><span>🌹</span><span>🌹</span><span>🌹</span></div>
+  <button id="musica">🎵 Pausar música</button>
+  <svg viewBox="0 0 300 340" role="img" aria-label="Pinito de Navidad con luces">
+    <rect x="132" y="280" width="36" height="45" fill="#6b4226"/>
+    <ellipse cx="150" cy="326" rx="140" ry="12" fill="#e8f1ff"/>
+    <g fill="#17603a"><path d="M150 160 280 290q-22-8-36 6-20-16-40 0-26-16-54 0-26-16-54 0-18-16-34-2-6-8-2-4Z"/></g>
+    <path d="M150 95 248 210q-24-8-38 5-22-15-42 0-20-15-40 0-24-14-40 0-16-13-36-5Z" fill="#1f7a4a"/>
+    <path d="M150 38 222 138q-20-8-32 4-20-14-40 0-20-14-40 0-14-12-32-4Z" fill="#2a935a"/>
+    <g fill="none" stroke="#ffd98a" stroke-width="4" stroke-linecap="round"><path d="M108 108q45 28 78-2"/><path d="M85 175q70 42 128-4"/><path d="M60 248q95 50 178-6"/></g>
+    <g stroke="#fff" stroke-width="2"><circle cx="150" cy="72" r="8" fill="#d62f4b"/><circle cx="128" cy="168" r="10" fill="#3d7bd9"/><circle cx="178" cy="150" r="9" fill="#d62f4b"/><circle cx="105" cy="235" r="11" fill="#d62f4b"/><circle cx="205" cy="228" r="11" fill="#a24fc4"/><circle cx="160" cy="262" r="10" fill="#3d7bd9"/></g>
+    <g fill="#d62f4b"><rect x="55" y="292" width="48" height="34" rx="3"/><rect x="200" y="298" width="55" height="28" rx="3" fill="#3d7bd9"/></g>
+    <path d="M79 292v34M227 298v28M79 292q-18-18-3-14zq18-18 3-14z" stroke="#ffd98a" stroke-width="5" fill="none"/>
+    <path d="M150 8l9 20 22 2-17 15 5 22-19-12-19 12 5-22-17-15 22-2Z" fill="#ffd34d"/>
+    <g fill="currentColor">
+      <circle class="luz" cx="140" cy="85" r="6" color="#ff5a6e"/><circle class="luz" cx="175" cy="120" r="6" color="#ffd34d"/>
+      <circle class="luz" cx="108" cy="125" r="6" color="#6fd3ff"/><circle class="luz" cx="145" cy="155" r="6" color="#ff9ad5"/>
+      <circle class="luz" cx="195" cy="190" r="6" color="#ff5a6e"/><circle class="luz" cx="100" cy="195" r="6" color="#ffd34d"/>
+      <circle class="luz" cx="140" cy="215" r="6" color="#6fd3ff"/><circle class="luz" cx="180" cy="245" r="6" color="#ff9ad5"/>
+      <circle class="luz" cx="85" cy="265" r="6" color="#ff5a6e"/><circle class="luz" cx="130" cy="270" r="6" color="#ffd34d"/>
+      <circle class="luz" cx="230" cy="272" r="6" color="#6fd3ff"/>
+    </g>
+  </svg>
+  <article class="poema">
+    <h2>Un poema para ti</h2>
+    <p><em>Si mi corazón pudiera hablar de ti, hasta las estrellas dejarían de brillar por un instante, solo para escucharlo porque es tan increíble cómo algo tan pequeño como un corazón puede guardar un amor tan inmenso y cómo alguien como tú puede convertirse en un universo para mí.</em></p>
+    <p class="firma">Con todo mi amor ❤️</p>
+  </article>
+  <div class="disco">
+    <h2>Nuestra canción 🎶</h2>
+    <p>Dale play cuando quieras</p>
+    <audio id="nuestra" src="cancion.mp3" controls preload="metadata"></audio>
+  </div>
+  <h2>Cupones de amor</h2>
+  <div class="cupones">
+    <label><span>Vale por un abrazo largo 🤗</span><input type="checkbox" class="tic" aria-label="Usar cupón"></label>
+    <label><span>Vale por: eliges tú la película 🎬</span><input type="checkbox" class="tic" aria-label="Usar cupón"></label>
+    <label><span>Vale por lo que tú quieras por toda una noche 🔥</span><input type="checkbox" class="tic" aria-label="Usar cupón"></label>
+    <label><span>Vale por un fetiche que quieras cumplir 😏</span><input type="checkbox" class="tic" aria-label="Usar cupón"></label>
+  </div>
+  <h2>¿Quieres pasar todas las Navidades conmigo y celebrar los años nuevos?</h2>
+  <div class="zona"><button id="si">Sí, quiero ❤️</button></div>
+  <p id="respuesta" role="status"></p>
+</main>
+<dialog id="seguro">
+  <p>¿Estás seguro? Después ya no vas a poder usar este cupón de nuevo.</p>
+  <button id="usar">Sí, usarlo ✔</button>
+  <button id="no">Todavía no</button>
+</dialog>
+
+<script>
+let lluvia;
+const $ = id => document.getElementById(id);
+function entrar(){
+  const v = $('clave').value.trim().toLowerCase().replace(/\s+/g,' ');
+  if(!['rosas','las rosas'].includes(v)){ $('error').textContent = 'Esa no es la contraseña. Mira la pista 🌹'; return; }
+  $('entrada').hidden = true;
+  $('regalo').hidden = false;
+  window.scrollTo(0,0);
+  lluvia = setInterval(caer, 350);
+  tocar();
+}
+function caer(){
+  const e = document.createElement('span');
+  const cosas = ['❤️','💕','❄️','🌹'];
+  e.className = 'cae';
+  e.textContent = cosas[Math.floor(Math.random()*cosas.length)];
+  e.style.left = Math.random()*95 + 'vw';
+  e.style.fontSize = 14 + Math.random()*18 + 'px';
+  e.style.animationDuration = 5 + Math.random()*5 + 's';
+  e.onanimationend = () => e.remove();
+  document.body.appendChild(e);
+}
+// Música de fondo: Jingle Bells
+let ctx, timer, sonando = false, i = 0;
+// Estribillo completo de Jingle Bells: nota y duración
+const notas = 'E1 E1 E2 E1 E1 E2 E1 G1 C1.5 D.5 E4 F1 F1 F1.5 F.5 F1 E1 E1 E.5 E.5 E1 D1 D1 E1 D2 G2 E1 E1 E2 E1 E1 E2 E1 G1 C1.5 D.5 E4 F1 F1 F1.5 F.5 F1 E1 E1 E.5 E.5 G1 G1 F1 D1 C4'.split(' ').map(t => [{C:523,D:587,E:659,F:698,G:784}[t[0]], Number(t.slice(1))]);
+function melodia(){
+  if(i >= notas.length) return parar();
+  const [f,d] = notas[i++], o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+  o.frequency.value = f; g.gain.setValueAtTime(.12,t); g.gain.exponentialRampToValueAtTime(.001,t+d*.28);
+  o.connect(g).connect(ctx.destination); o.start(); o.stop(t+d*.28);
+  timer = setTimeout(melodia, d*280);
+}
+function tocar(){
+  sonando = true; $('musica').textContent = '🎵 Pausar música';
+  ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); ctx.resume();
+  $('nuestra').pause(); clearTimeout(timer); melodia();
+}
+function parar(){
+  sonando = false; i = 0; clearTimeout(timer); $('musica').textContent = '🎵 Poner música';
+}
+$('musica').onclick = () => {
+  if(!sonando) return tocar();
+  sonando = false; clearTimeout(timer); $('musica').textContent = '🎵 Poner música';
+};
+$('si').onclick = () => {
+  clearInterval(lluvia);
+  document.querySelectorAll('.cae').forEach(e => e.remove());
+  $('respuesta').textContent = 'Te amo, tú eres el mejor regalo de Navidad 🎄❤️';
+  $('si').disabled = true;
+  for(let n=0;n<6;n++) setTimeout(() => fuego(n%2), n*450);
+};
+function fuego(lado){
+  const color = ['#ffd34d','#ff5a6e','#6fd3ff','#ff9ad5'][Math.floor(Math.random()*4)];
+  const x = lado ? 92 : 8, y = -20 + Math.random()*60;
+  for(let k=0;k<18;k++){
+    const p = document.createElement('i'), a = k*Math.PI/9;
+    p.className = 'chispa';
+    p.style.cssText = `left:${x}%;top:${y}%;background:${color};box-shadow:0 0 8px ${color}`;
+    $('si').parentNode.appendChild(p);
+    p.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${Math.cos(a)*55}px,${Math.sin(a)*55}px)`,opacity:0}],{duration:1100,easing:'ease-out',fill:'forwards'}).onfinish = () => p.remove();
+  }
+}
+// Cupones: una vez usados, quedan marcados (también al recargar)
+let pendiente;
+document.querySelectorAll('.tic').forEach((c,n) => {
+  c.marcar = () => { c.checked = true; c.disabled = true; c.parentNode.classList.add('usado'); try{ localStorage.setItem('cupon'+n,'1'); }catch(e){} };
+  try{ if(localStorage.getItem('cupon'+n)) c.marcar(); }catch(e){}
+  c.onclick = ev => { ev.preventDefault(); pendiente = c; $('seguro').showModal(); };
+});
+$('usar').onclick = () => { $('seguro').close(); const c = pendiente; setTimeout(() => c.marcar()); };
+$('no').onclick = () => $('seguro').close();
+$('nuestra').onplay = () => { parar(); };
+$('entrar').onclick = entrar;
+$('clave').onkeydown = e => { if(e.key === 'Enter') entrar(); };
+</script>
+</body>
+</html>

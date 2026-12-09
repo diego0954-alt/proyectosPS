@@ -36,7 +36,9 @@ document.head.insertAdjacentHTML('beforeend', `<style>
 </style>`);
 const abrir = document.createElement('button');
 abrir.id = 'abrirUni'; abrir.textContent = '✨ Ver Universo';
-document.getElementById('regalo').prepend(abrir);
+abrir.hidden = true;
+document.getElementById('respuesta').after(abrir);
+document.getElementById('si').addEventListener('click', () => { abrir.hidden = false; setTimeout(() => abrir.scrollIntoView({behavior:'smooth',block:'center'}),300); });
 const al = (a,b) => a + Math.random()*(b-a);
 
 abrir.onclick = () => {
